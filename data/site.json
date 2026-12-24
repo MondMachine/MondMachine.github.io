@@ -1,0 +1,43 @@
+{
+  "studio": "MondMachine",
+  "languages": [
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "label": "ES",
+      "name": "Español"
+    }
+  ],
+  "default_language": "en",
+  "storage_key": "mondmachine-lang",
+  "logo": "assets/mondmachine.svg",
+  "games": [
+    {
+      "id": "lastbands",
+      "name": "LAST BANDS",
+      "logo": "assets/lastbands-logo.svg",
+      "video": "assets/reactor.mp4",
+      "poster": "assets/reactor.webp",
+      "site": "https://mondmachine.github.io/LastBands-Releases/",
+      "download": "https://github.com/MondMachine/LastBands-Releases/releases/latest/download/LastBands_Setup.exe"
+    }
+  ],
+  "partners": [
+    {
+      "id": "lstudios",
+      "name": "L Studios",
+      "logo": "assets/lstudios.png",
+      "url": "https://www.lstudios.online/"
+    }
+  ],
+  "links": [
+    {
+      "key": "github",
+      "href": "https://github.com/MondMachine"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <meta name="description" content="">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="doors" aria-hidden="true"><div class="door door-left"></div><div class="door door-right"></div></div>
+  <a class="skip" href="#main" data-i18n="ui.skip"></a>
+  <header class="topbar">
+    <a class="brand" href="#top" data-site="studio"></a>
+    <nav data-i18n-label="ui.nav_label"><ul>
+      <li><a href="#games" data-i18n="ui.nav.games"></a></li>
+      <li><a href="#partners" data-i18n="ui.nav.partners"></a></li>
+    </ul></nav>
+    <div class="lang" role="group" id="lang" data-i18n-label="ui.language_label"></div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <svg class="hero-stage" viewBox="0 0 1000 500" aria-hidden="true">
+        <g class="stage-shake"><image class="stage-gear" id="hero-logo" x="360" y="110" width="280" height="280"/></g>
+        <rect class="stage-flash" width="1000" height="500" fill="#fff"/>
+      </svg>
+      <p class="eyebrow reveal" data-i18n="ui.eyebrow"></p>
+      <h1 id="hero-title" class="hero-title"></h1>
+      <p class="lead reveal" data-i18n="ui.lead"></p>
+    </section>
+
+    <section id="games" class="band" aria-labelledby="games-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="ui.games_eyebrow"></p><h2 id="games-title" data-i18n="ui.games_title"></h2></header>
+      <ul id="game-list"></ul>
+    </section>
+
+    <section id="partners" class="band" aria-labelledby="partners-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="ui.partners_eyebrow"></p><h2 id="partners-title" data-i18n="ui.partners_title"></h2></header>
+      <ul class="partners" id="partner-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="copyright"></p>
+    <ul id="footer-links"></ul>
+  </footer>
+
+  <template id="tpl-game">
+    <li class="game reveal">
+      <article>
+        <video class="game-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="game-body">
+          <h3><img class="game-logo" width="399" height="64" alt=""></h3>
+          <p class="eyebrow game-tag"></p>
+          <p class="game-text"></p>
+          <div class="cta"><a class="btn game-download"></a><a class="link game-site"></a></div>
+        </div>
+      </article>
+    </li>
+  </template>
+  <template id="tpl-partner">
+    <li class="partner reveal"><a><img width="310" height="375" loading="lazy" alt=""><span class="partner-text"></span><span class="link"></span></a></li>
+  </template>
+</body>
+</html>

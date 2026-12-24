@@ -1,0 +1,24 @@
+{
+  "meta": { "title": "{studio} — estudio independiente de videojuegos", "description": "{studio} es un estudio independiente que hace juegos para PC." },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "language_label": "Idioma",
+    "nav_label": "Secciones",
+    "nav": { "games": "Juegos", "partners": "Socios" },
+    "eyebrow": "Estudio independiente de videojuegos",
+    "lead": "Hacemos juegos competitivos, ruidosos y raros: monstruos, máquinas y mutantes bajo un cielo radiactivo.",
+    "games_eyebrow": "Nuestros juegos",
+    "games_title": "Juegos",
+    "partners_eyebrow": "Trabajamos con",
+    "partners_title": "Socios",
+    "github": "GitHub",
+    "visit": "Visita {name}",
+    "logo_alt": "Logo de {name}"
+  },
+  "games": {
+    "lastbands": { "tag": "Hero shooter 5v5 · Windows · Gratis", "text": "Doce campeones, seis mapas, un editor de mapas incluido y una comunidad que construye sus propias arenas.", "site": "Ver la web", "download": "Descarga gratis" }
+  },
+  "partners": {
+    "lstudios": { "text": "Codesarrolladores de LAST BANDS." }
+  }
+}

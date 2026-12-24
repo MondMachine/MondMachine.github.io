@@ -1,0 +1,24 @@
+{
+  "meta": { "title": "{studio} — independent game studio", "description": "{studio} is an independent studio making games for PC." },
+  "ui": {
+    "skip": "Skip to content",
+    "language_label": "Language",
+    "nav_label": "Sections",
+    "nav": { "games": "Games", "partners": "Partners" },
+    "eyebrow": "Independent game studio",
+    "lead": "We build loud, strange, competitive games: monsters, machines and mutants under a radioactive sky.",
+    "games_eyebrow": "Our games",
+    "games_title": "Games",
+    "partners_eyebrow": "Working with",
+    "partners_title": "Partners",
+    "github": "GitHub",
+    "visit": "Visit {name}",
+    "logo_alt": "{name} logo"
+  },
+  "games": {
+    "lastbands": { "tag": "5v5 hero shooter · Windows · Free", "text": "Twelve champions, six maps, a built-in map editor and a community that builds its own arenas.", "site": "Visit the site", "download": "Download free" }
+  },
+  "partners": {
+    "lstudios": { "text": "Co-developers of LAST BANDS." }
+  }
+}
