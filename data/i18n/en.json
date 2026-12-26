@@ -1,24 +1,75 @@
 {
-  "meta": { "title": "{studio} — independent game studio", "description": "{studio} is an independent studio making games for PC." },
+  "meta": {
+    "title": "{studio} — independent game studio",
+    "description": "{studio} is an independent studio making games for PC."
+  },
   "ui": {
     "skip": "Skip to content",
     "language_label": "Language",
     "nav_label": "Sections",
-    "nav": { "games": "Games", "partners": "Partners" },
-    "eyebrow": "Independent game studio",
+    "nav": {
+      "games": "Games",
+      "about": "Studio",
+      "news": "News",
+      "support": "Support"
+    },
     "lead": "We build loud, strange, competitive games: monsters, machines and mutants under a radioactive sky.",
-    "games_eyebrow": "Our games",
     "games_title": "Games",
-    "partners_eyebrow": "Working with",
-    "partners_title": "Partners",
     "github": "GitHub",
-    "visit": "Visit {name}",
-    "logo_alt": "{name} logo"
+    "logo_alt": "{name} logo",
+    "about_title": "Small team, loud games",
+    "about_lead": "{studio} is an independent studio. We make our own engine work, art, music and maps, and we ship updates often, shaped by what players tell us.",
+    "news_title": "News",
+    "read_more": "Read more",
+    "support_title": "Support",
+    "support_links": {
+      "report": "Report a bug",
+      "download": "Download the latest version",
+      "notes": "All release notes"
+    },
+    "faq": [
+      {
+        "q": "Is LAST BANDS free?",
+        "a": "Yes. Download it and play, no purchase needed."
+      },
+      {
+        "q": "What do I need to run it?",
+        "a": "Windows 10 or 11, 64-bit. Ultra quality is optional and needs a stronger graphics card."
+      },
+      {
+        "q": "How do I update?",
+        "a": "The launcher updates the game on its own every time you open it."
+      },
+      {
+        "q": "How do I play with friends?",
+        "a": "One player hosts a local server (UDP 7777) and the others join with that IP."
+      },
+      {
+        "q": "I found a bug. Where do I report it?",
+        "a": "Open an issue on our GitHub with what happened and, if you can, a screenshot."
+      }
+    ],
+    "support_text": {
+      "report": "Something broke? Tell us what happened, with a screenshot if you can.",
+      "download": "Get the newest build with the launcher that keeps it updated.",
+      "notes": "Every change, fix and balance pass, version by version."
+    },
+    "faq_title": "Frequently asked questions",
+    "made_with": "Co-developed with",
+    "rights": "All rights reserved."
   },
   "games": {
-    "lastbands": { "tag": "5v5 hero shooter · Windows · Free", "text": "Twelve champions, six maps, a built-in map editor and a community that builds its own arenas.", "site": "Visit the site", "download": "Download free" }
+    "lastbands": {
+      "tag": "A free 5v5 hero shooter for Windows.",
+      "text": "Twelve champions, six maps, a built-in map editor and a community that builds its own arenas.",
+      "site": "Visit the site",
+      "download": "Download free"
+    }
   },
-  "partners": {
-    "lstudios": { "text": "Co-developers of LAST BANDS." }
+  "news": {
+    "lastbands_020": {
+      "title": "LAST BANDS 0.2.0 is out",
+      "text": "All twelve champions rebuilt, Ultra quality, more graphics options, a developer console and animated loading screens."
+    }
   }
 }

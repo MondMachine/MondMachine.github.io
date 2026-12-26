@@ -7,62 +7,123 @@
   <meta name="description" content="">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/machine/gate_left.webp">
+  <link rel="preload" as="image" href="assets/machine/gate_right.webp">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="doors" aria-hidden="true"><div class="door door-left"></div><div class="door door-right"></div></div>
+  <div class="opening" id="opening" aria-hidden="true">
+    <div class="gate">
+      <img class="leaf left" src="assets/machine/gate_left.webp" width="1400" height="1400" alt="">
+      <img class="leaf right" src="assets/machine/gate_right.webp" width="1400" height="1400" alt="">
+    </div>
+  </div>
   <a class="skip" href="#main" data-i18n="ui.skip"></a>
   <header class="topbar">
-    <a class="brand" href="#top" data-site="studio"></a>
-    <nav data-i18n-label="ui.nav_label"><ul>
-      <li><a href="#games" data-i18n="ui.nav.games"></a></li>
-      <li><a href="#partners" data-i18n="ui.nav.partners"></a></li>
-    </ul></nav>
-    <div class="lang" role="group" id="lang" data-i18n-label="ui.language_label"></div>
+    <a class="brand" href="#top" data-site-label="studio"><img src="assets/mondmachine.svg" width="44" height="44" alt=""></a>
+    <nav data-i18n-label="ui.nav_label"><ul id="nav"></ul></nav>
+    <div class="lang" id="lang">
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <span id="lang-current"></span>
+      </button>
+      <ul class="lang-menu" id="lang-menu" hidden></ul>
+    </div>
   </header>
 
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <svg class="hero-stage" viewBox="0 0 1000 500" aria-hidden="true">
-        <g class="stage-shake"><image class="stage-gear" id="hero-logo" x="360" y="110" width="280" height="280"/></g>
-        <rect class="stage-flash" width="1000" height="500" fill="#fff"/>
-      </svg>
-      <p class="eyebrow reveal" data-i18n="ui.eyebrow"></p>
-      <h1 id="hero-title" class="hero-title"></h1>
-      <p class="lead reveal" data-i18n="ui.lead"></p>
+      <h1 id="hero-title" class="sr-only" data-site="studio"></h1>
+      <div class="wordmark" aria-hidden="true">
+        <svg width="0" height="0" class="moon-masks"><mask id="moon-hole"><rect x="-124" y="-124" width="248" height="248" fill="#fff"/><circle r="80"/></mask><mask id="moon-bite"><rect x="-124" y="-124" width="248" height="248" fill="#fff"/><polygon points="74.00,-18.00 81.36,-9.87 79.45,-1.93 69.20,1.98 65.60,7.86 66.77,18.77 60.56,24.07 49.98,21.20 43.60,23.85 38.13,33.36 30.00,34.00 23.12,25.46 16.40,23.85 6.39,28.33 -0.56,24.07 -1.11,13.11 -5.60,7.86 -16.33,5.61 -19.45,-1.93 -13.46,-11.12 -14.00,-18.00 -21.36,-26.13 -19.45,-34.07 -9.20,-37.98 -5.60,-43.86 -6.77,-54.77 -0.56,-60.07 10.02,-57.20 16.40,-59.85 21.87,-69.36 30.00,-70.00 36.88,-61.46 43.60,-59.85 53.61,-64.33 60.56,-60.07 61.11,-49.11 65.60,-43.86 76.33,-41.61 79.45,-34.07 73.46,-24.88"/></mask></svg>
+        <svg class="word-mond" viewBox="0 -86 258.5 101" width="258.5" height="101">
+          <path class="glyph" style="--index:0" d="M33.5 -32.4 52.3 -71H63.6L51.1 0H40.3L49.1 -49.6L49.3 -46.4L33 -12.5H26.9L22.4 -45.5L24.1 -49.6L15.4 0H4.3L16.9 -71H28.5Z"/>
+          <g class="moon" transform="translate(111.5 -35.5) scale(0.4032)"><circle class="moon-back" r="84"/><g class="moon-wheel"><g class="moon-spin"><polygon points="102.00,0.00 122.34,20.20 120.76,28.16 94.24,39.03 88.33,51.00 95.85,78.66 90.50,84.77 62.09,80.92 51.00,88.33 43.68,116.05 36.00,118.66 13.31,101.13 0.00,102.00 -20.20,122.34 -28.16,120.76 -39.03,94.24 -51.00,88.33 -78.66,95.85 -84.77,90.50 -80.92,62.09 -88.33,51.00 -116.05,43.68 -118.66,36.00 -101.13,13.31 -102.00,0.00 -122.34,-20.20 -120.76,-28.16 -94.24,-39.03 -88.33,-51.00 -95.85,-78.66 -90.50,-84.77 -62.09,-80.92 -51.00,-88.33 -43.68,-116.05 -36.00,-118.66 -13.31,-101.13 -0.00,-102.00 20.20,-122.34 28.16,-120.76 39.03,-94.24 51.00,-88.33 78.66,-95.85 84.77,-90.50 80.92,-62.09 88.33,-51.00 116.05,-43.68 118.66,-36.00 101.13,-13.31" mask="url(#moon-hole)"/></g></g><circle class="moon-face" r="66" mask="url(#moon-bite)"/></g>
+          <g transform="translate(-9.5 0)"><path class="glyph" style="--index:2" d="M168.8 -0 181.3 -71H190.9L199.2 -23.6L197.5 -21.7L206.2 -71H217.3L204.8 -0H195.1L186.5 -44.7L188.1 -46.6L179.9 -0Z"/><path class="glyph" style="--index:3" d="M225.5 0 227.5 -11.6H236.6Q239.1 -11.6 240.7 -13.1Q242.2 -14.6 242.7 -17.3L249.1 -53.7Q249.6 -56.4 248.6 -57.9Q247.5 -59.4 245.1 -59.4H236L238 -71H248.3Q256 -71 259.5 -66.8Q263 -62.6 261.6 -55.1L254.7 -15.9Q253.8 -10.9 251.3 -7.3Q248.8 -3.8 244.8 -1.9Q240.9 0 235.8 0ZM217.4 0 230 -71H242.1L229.6 0Z"/></g>
+        </svg>
+        <svg class="word-machine" viewBox="0 -86 321 101" width="321" height="101">
+          <path class="glyph" style="--index:4" d="M33.5 -32.4 52.3 -71H63.6L51.1 0H40.3L49.1 -49.6L49.3 -46.4L33 -12.5H26.9L22.4 -45.5L24.1 -49.6L15.4 0H4.3L16.9 -71H28.5Z"/>
+          <path class="glyph" style="--index:5" d="M60.4 0 89.9 -71H98.4L102.8 0H90.8L89.8 -46.5L72.4 0ZM73.9 -11 75.9 -22.4H95.2L93.2 -11Z"/>
+          <path class="glyph" style="--index:6" d="M129 0.7Q123.6 0.7 120.2 -1.4Q116.7 -3.5 115.4 -7.6Q114.1 -11.6 115.1 -17.3L121.5 -53.7Q122.5 -59.4 125.3 -63.5Q128 -67.5 132.2 -69.6Q136.4 -71.7 141.7 -71.7Q147.2 -71.7 150.6 -69.6Q154 -67.5 155.3 -63.4Q156.6 -59.4 155.6 -53.6L154.6 -47.9H142.3L143.3 -53.6Q143.7 -55.4 143.3 -56.7Q143 -58 142.1 -58.7Q141.1 -59.5 139.6 -59.5Q137.4 -59.5 135.8 -57.9Q134.3 -56.4 133.8 -53.7L127.4 -17.3Q126.9 -14.6 127.9 -13.1Q128.9 -11.6 131.1 -11.6Q133.5 -11.6 135 -13.1Q136.5 -14.6 136.9 -17.4L138 -23.1H150.2L149.2 -17.4Q148.2 -11.6 145.5 -7.6Q142.8 -3.5 138.6 -1.4Q134.4 0.7 129 0.7Z"/>
+          <path class="glyph" style="--index:7" d="M179.5 0 192 -71H204.2L191.6 0ZM157.8 0 170.4 -71H182.5L170 0ZM168.8 -29.3 170.8 -40.7H194.6L192.6 -29.3Z"/>
+          <path class="glyph" style="--index:8" d="M228 -71 215.5 0H203.4L215.9 -71Z"/>
+          <path class="glyph" style="--index:9" d="M227.2 -0 239.7 -71H249.2L257.6 -23.6L255.9 -21.7L264.6 -71H275.6L263.1 -0H253.5L244.9 -44.7L246.5 -46.6L238.3 -0Z"/>
+          <path class="glyph" style="--index:10" d="M275.8 0 288.3 -71H300.4L287.9 0ZM281.2 0 283.3 -11.8H309.4L307.3 0ZM286.4 -29.4 288.4 -41.2H312.2L310.1 -29.4ZM291.6 -59.2 293.7 -71H319.9L317.8 -59.2Z"/>
+        </svg>
+      </div>
+      <p class="lead" data-i18n="ui.lead"></p>
     </section>
 
-    <section id="games" class="band" aria-labelledby="games-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="ui.games_eyebrow"></p><h2 id="games-title" data-i18n="ui.games_title"></h2></header>
+    <section id="games" aria-labelledby="games-title">
+      <h2 id="games-title" class="sr-only" data-i18n="ui.games_title"></h2>
       <ul id="game-list"></ul>
     </section>
 
-    <section id="partners" class="band" aria-labelledby="partners-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="ui.partners_eyebrow"></p><h2 id="partners-title" data-i18n="ui.partners_title"></h2></header>
-      <ul class="partners" id="partner-list"></ul>
+    <section id="news" class="band" aria-labelledby="news-title">
+      <h2 id="news-title" class="sr-only" data-i18n="ui.news_title"></h2>
+      <ul id="news-list"></ul>
+    </section>
+
+    <section id="about" class="panel press" aria-labelledby="about-title">
+      <div class="band about">
+        <h2 id="about-title" class="forge" data-i18n="ui.about_title"></h2>
+        <p class="lead" data-i18n="ui.about_lead"></p>
+      </div>
+    </section>
+
+    <section id="support" class="panel louvre" aria-labelledby="support-title">
+      <div class="band">
+        <h2 id="support-title" data-i18n="ui.support_title"></h2>
+        <div class="support">
+          <ul class="help" id="support-links"></ul>
+          <div class="faq">
+            <h3 data-i18n="ui.faq_title"></h3>
+            <div id="faq"></div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p id="copyright"></p>
-    <ul id="footer-links"></ul>
+  <footer class="footer band">
+    <div class="footer-row">
+      <img src="assets/mondmachine-name.svg" width="571" height="101" loading="lazy" alt="MondMachine">
+      <ul id="footer-nav"></ul>
+    </div>
+    <div class="footer-row legal">
+      <p id="copyright"></p>
+      <ul id="footer-links"></ul>
+    </div>
   </footer>
 
   <template id="tpl-game">
-    <li class="game reveal">
+    <li class="game">
       <article>
-        <video class="game-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="game-media"><video muted loop playsinline preload="none" aria-hidden="true"></video><div class="shutter"></div></div>
         <div class="game-body">
-          <h3><img class="game-logo" width="399" height="64" alt=""></h3>
-          <p class="eyebrow game-tag"></p>
-          <p class="game-text"></p>
-          <div class="cta"><a class="btn game-download"></a><a class="link game-site"></a></div>
+          <div>
+            <h3><img width="315" height="64" alt=""></h3>
+            <p class="game-tag"></p>
+            <p class="game-partner"><span></span> <a><img width="717" height="160" loading="lazy" alt=""></a></p>
+          </div>
+          <div>
+            <p class="game-text"></p>
+            <div class="cta"><a class="btn"></a><a class="link"></a></div>
+          </div>
         </div>
       </article>
     </li>
   </template>
-  <template id="tpl-partner">
-    <li class="partner reveal"><a><img width="310" height="375" loading="lazy" alt=""><span class="partner-text"></span><span class="link"></span></a></li>
+  <template id="tpl-news">
+    <li class="news-item"><a>
+      <span class="slabs">
+        <img class="load" loading="lazy" decoding="async" width="1280" height="720" alt=""><i></i><i></i><i></i><i></i>
+      </span>
+      <span class="news-body"><time></time><h3></h3><span class="news-text"></span><span class="link"></span></span>
+    </a></li>
+  </template>
+  <template id="tpl-help">
+    <li><a><span class="help-title"></span><span class="help-text"></span></a></li>
   </template>
 </body>
 </html>

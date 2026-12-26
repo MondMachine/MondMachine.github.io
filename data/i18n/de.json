@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "{studio} — unabhängiges Spielestudio",
+    "description": "{studio} ist ein unabhängiges Studio, das Spiele für den PC entwickelt."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "language_label": "Sprache",
+    "nav_label": "Bereiche",
+    "nav": {
+      "games": "Spiele",
+      "about": "Studio",
+      "news": "News",
+      "support": "Support"
+    },
+    "lead": "Wir machen laute, schräge Wettkampfspiele: Monster, Maschinen und Mutanten unter einem radioaktiven Himmel.",
+    "games_title": "Spiele",
+    "github": "GitHub",
+    "logo_alt": "Logo von {name}",
+    "about_title": "Kleines Team, laute Spiele",
+    "about_lead": "{studio} ist ein unabhängiges Studio. Code, Grafik, Musik und Karten machen wir selbst, und wir veröffentlichen oft Updates, die sich nach dem Feedback der Spieler richten.",
+    "news_title": "News",
+    "read_more": "Weiterlesen",
+    "support_title": "Support",
+    "support_links": {
+      "report": "Fehler melden",
+      "download": "Neueste Version laden",
+      "notes": "Alle Versionshinweise"
+    },
+    "faq": [
+      {
+        "q": "Ist LAST BANDS kostenlos?",
+        "a": "Ja. Herunterladen und spielen, ganz ohne Kauf."
+      },
+      {
+        "q": "Was brauche ich dafür?",
+        "a": "Windows 10 oder 11, 64 Bit. Ultra-Qualität ist optional und braucht eine stärkere Grafikkarte."
+      },
+      {
+        "q": "Wie aktualisiere ich es?",
+        "a": "Der Launcher aktualisiert das Spiel bei jedem Start von selbst."
+      },
+      {
+        "q": "Wie spiele ich mit Freunden?",
+        "a": "Ein Spieler startet einen lokalen Server (UDP 7777), die anderen treten über dessen IP bei."
+      },
+      {
+        "q": "Ich habe einen Fehler gefunden. Wo melde ich ihn?",
+        "a": "Eröffne ein Issue auf unserem GitHub, beschreibe, was passiert ist, und füge wenn möglich einen Screenshot an."
+      }
+    ],
+    "support_text": {
+      "report": "Etwas ist kaputt? Erzähl uns, was passiert ist, am besten mit Screenshot.",
+      "download": "Hol dir die neueste Version mit dem Launcher, der sie aktuell hält.",
+      "notes": "Jede Änderung, Korrektur und Balance-Anpassung, Version für Version."
+    },
+    "faq_title": "Häufige Fragen",
+    "made_with": "Entwickelt zusammen mit",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "games": {
+    "lastbands": {
+      "tag": "Ein kostenloser 5v5-Hero-Shooter für Windows.",
+      "text": "Zwölf Champions, sechs Karten, ein eingebauter Karteneditor und eine Community, die ihre eigenen Arenen baut.",
+      "site": "Zur Website",
+      "download": "Kostenlos laden"
+    }
+  },
+  "news": {
+    "lastbands_020": {
+      "title": "LAST BANDS 0.2.0 ist da",
+      "text": "Alle zwölf Champions überarbeitet, Ultra-Qualität, mehr Grafikoptionen, eine Entwicklerkonsole und animierte Ladebildschirme."
+    }
+  }
+}
